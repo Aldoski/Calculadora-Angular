@@ -1,0 +1,30 @@
+<div class = "container mt-5">
+    <div class = "d-flex justify-content-center">
+        <div class = "w-25">
+        <div class ="mb-3 d-flex align-items-center">
+            <label for="operando1" class="form-label me-2 text-nowrap">Operando 1:</label>
+            <input type="number" id="operando1" class="form-control" [(ngModel)]="operando1">
+        </div>
+
+        <div class ="mb-3 d-flex align-items-center">
+            <label for="operando2" class="form-label me-2 text-nowrap">Operando 2:</label>
+            <input type="number" id="operando2" class="form-control" [(ngModel)]="operando2">   
+        </div>
+
+        <button class="btn btn-primary w-100 mb-3" (click)="sumar()">Sumar</button>
+        <button class="btn btn-primary w-100 mb-3" (click)="restar()">Restar</button>
+        <button class="btn btn-primary w-100 mb-3" (click)="multiplicar()">Multiplicar</button>
+        <button class="btn btn-primary w-100 mb-3" (click)="dividir()">Dividir</button>
+        <p class="text-center">Resultado: {{ resultado }}</p>
+
+
+
+
+        </div>
+
+
+    </div>
+
+
+
+</div>
